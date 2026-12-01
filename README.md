@@ -1,6 +1,6 @@
 v<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Luis+%F0%9F%91%8B;Software+Developer+%40+42+Heilbronn;From+low-level+C+to+local+LLMs+%F0%9F%A4%96" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Luis;Software+Developer+%40+42+Heilbronn;From+low-level+C+to+local+LLMs+%F0%9F%A4%96" alt="Typing SVG" />
 
 **Student at 42 Heilbronn · building everything from libc re-implementations to RAG pipelines**
 
