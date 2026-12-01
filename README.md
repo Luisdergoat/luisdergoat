@@ -15,10 +15,8 @@ v<div align="center">
 ## About me
 
 -  Learning software engineering at **42 Heilbronn**: peer-to-peer, project-based, no teachers
--  Currently building **RAG against the machine**, a retrieval-augmented QA system over the vLLM codebase
+-  Currently learning GO for cloud development
 -  Built and shipped **Clipply**, a macOS app written in Swift, now on the Mac App Store
--  **Open to a remote Software Developer internship** in Germany
--  Fun fact: I also run my own Korean skincare brand, **KIMMINO**
 
 ---
 
