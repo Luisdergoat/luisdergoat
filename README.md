@@ -12,17 +12,17 @@ v<div align="center">
 
 ---
 
-## 🧑‍💻 About me
+## About me
 
-- 🎓 Learning software engineering at **42 Heilbronn**: peer-to-peer, project-based, no teachers
-- 🔭 Currently building **RAG against the machine**, a retrieval-augmented QA system over the vLLM codebase
-- 🍎 Built and shipped **Clipply**, a macOS app written in Swift, now on the Mac App Store
-- 💼 **Open to a remote Software Developer internship** in Germany
-- ⚡ Fun fact: I also run my own Korean skincare brand, **KIMMINO**
+-  Learning software engineering at **42 Heilbronn**: peer-to-peer, project-based, no teachers
+-  Currently building **RAG against the machine**, a retrieval-augmented QA system over the vLLM codebase
+-  Built and shipped **Clipply**, a macOS app written in Swift, now on the Mac App Store
+-  **Open to a remote Software Developer internship** in Germany
+-  Fun fact: I also run my own Korean skincare brand, **KIMMINO**
 
 ---
 
-## 🛠️ Tech stack
+##  Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,js,html,css,fastapi,pytorch,linux,bash,git,vscode&perline=12" alt="Tech stack" />
@@ -30,16 +30,16 @@ v<div align="center">
 
 ---
 
-## 🚀 Featured projects
+##  Featured projects
 
-### 🤖 AI & LLMs
+###  AI & LLMs
 
 | Project | What it does | Stack |
 |---|---|---|
 | [**RAG against the machine**](https://github.com/Luisdergoat/RAG-against-the-machine) | Ask a question about the vLLM codebase and get the exact source locations plus a grounded answer from a small local model | Python · BM25 · Qwen3-0.6B · uv |
 | [**Call Me Maybe**](https://github.com/Luisdergoat/Call_me_maybe) | Turns plain English into structured JSON function calls using **constrained decoding implemented from scratch**, so the output is always valid | Python · PyTorch · Transformers |
 
-### 🎮 Games & Simulations
+###  Games & Simulations
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -48,7 +48,7 @@ v<div align="center">
 | [**A_Maze_ing**](https://github.com/Luisdergoat/A_Maze_ing) | Configurable maze generator and solver with seeds, perfect/imperfect mazes and terminal rendering, packaged as a reusable pip module *(team project)* | Python · rich · packaging |
 | [**Codexion**](https://github.com/Luisdergoat/Codexion) | Concurrency simulation inspired by the Dining Philosophers problem, preventing deadlock, starvation and burnout with a priority-queue scheduler | C · POSIX threads · mutexes · condition variables |
 
-### ⚙️ Algorithms & Low-level C
+###  Algorithms & Low-level C
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -57,12 +57,12 @@ v<div align="center">
 | [**ft_printf**](https://github.com/Luisdergoat/2-Printft) | Re-implementation of `printf` with variadic arguments | C |
 | [**libft**](https://github.com/Luisdergoat/1-libft) | My own C standard library, the foundation for all later C projects | C |
 
-> 📚 Also on my profile: [**42 Python Modules**](https://github.com/Luisdergoat/42-Python-modules), a learning path from Python basics to OOP, packaging and decorators, and [**Netpractice**](https://github.com/Luisdergoat/Netpractice) on IP addressing and networking.
+>  Also on my profile: [**42 Python Modules**](https://github.com/Luisdergoat/42-Python-modules), a learning path from Python basics to OOP, packaging and decorators, and [**Netpractice**](https://github.com/Luisdergoat/Netpractice) on IP addressing and networking.
 
 ---
 
 <div align="center">
 
-**Let's build something together!** Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/luis-uns%C3%B6ld-037b24400). 🚀
+**Let's build something together!** Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/luis-uns%C3%B6ld-037b24400). 
 
 </div
